@@ -51,7 +51,7 @@ not our immediate focus.
   consumes a one-time key, so signing state must survive restarts.
   See: [NIST SP 800-208][stateful]
 
-### Post-quantum VRFS
+### Post-quantum VRF
 - [`lav-vrf`][lav]: (EXPERIMENTAL) implements LaV, a stateless lattice-based
   verifiable random function.
 
