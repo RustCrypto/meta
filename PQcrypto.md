@@ -38,16 +38,16 @@ our immediate focus.
 
 - [`frodo-kem`][frodo]: implements ISO-standardized FrodoKEM.
 - [`hqc-kem`][hqc]: implements HQC, NIST's selected code-based KEM.
-- [`sntrup-kem`][sntrup] implements Streamlined NTRU Prime.
-- [`x-wing`][x-wing] hybrid KEM that combines ML-KEM-768 with X25519.
+- [`sntrup-kem`][sntrup]: implements Streamlined NTRU Prime.
+- [`x-wing`][x-wing]: hybrid KEM that combines ML-KEM-768 with X25519.
 
 ### Stateful signatures
 
 NOTE: these generally lag behind `slh-dsa` in implementation quality and are
 not our immediate focus.
 
-- [`lms-signature`][lms] implements LMS and LM-OTS.
-- [`xmss`][xmss] implements XMSS and its multi-tree variant. Each signature
+- [`lms-signature`][lms]: implements LMS and LM-OTS.
+- [`xmss`][xmss]: implements XMSS and its multi-tree variant. Each signature
   consumes a one-time key, so signing state must survive restarts.
   See: [NIST SP 800-208][stateful]
 
