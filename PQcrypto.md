@@ -22,12 +22,12 @@ See the [NIST PQC FAQ][aes].
 
 ## SSH
 
-- [`ssh-protocol` 0.4.0][ssh-protocol] implements hybrid ML-KEM-768 and X25519
-  key exchange for SSH connections when the `mlkem768x25519-sha256` Cargo
-  feature is enabled. See also: [RFC 10042][ssh-kex].
 - [`ssh-key`][ssh-key] creates and verifies **SSHSIG** signatures for files,
   Git commits and tags using `ssh-mldsa44-ed25519` or `ssh-mldsa87-p384`.
   See also: [OpenSSH signature format][sshsig].
+- [`ssh-protocol` 0.4.0][ssh-protocol] implements hybrid ML-KEM-768 and X25519
+  key exchange for SSH connections when the `mlkem768x25519-sha256` Cargo
+  feature is enabled. See also: [RFC 10042][ssh-kex].
 
 ## Other crates
 
